@@ -1,2 +1,5 @@
-# mobziii.github.io
-Portfolio of Mobina Shahbazi
+# Mobzi
+
+Portfolio of Mobina Shahbazi, photographer and graphic designer.
+
+https://mobziii.github.io

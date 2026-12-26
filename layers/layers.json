@@ -1,0 +1,90 @@
+{
+  "layers": [
+    {
+      "file": "01-window.webp",
+      "pivot": null,
+      "near": [0.92, 0.92]
+    },
+    {
+      "file": "02-room.webp",
+      "pivot": null,
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "03-bag.webp",
+      "pivot": [951, 541],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "04-dried-plant.webp",
+      "pivot": [1013, 533],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "05-tape.webp",
+      "pivot": null,
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "06-tablet.webp",
+      "pivot": null,
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "07-hand.webp",
+      "pivot": [1530, 1165],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "08-body.webp",
+      "pivot": [1250, 1500],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "09-chair.webp",
+      "pivot": null,
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "10-head.webp",
+      "pivot": [1200, 800],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "11-cat.webp",
+      "pivot": [2320, 1160],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "12-plant-tall.webp",
+      "pivot": [505, 1370],
+      "near": [1.1, 1.0]
+    },
+    {
+      "file": "13-plant-monstera.webp",
+      "pivot": [172, 1400],
+      "near": [1.1, 1.0]
+    },
+    {
+      "file": "14-plant-sill.webp",
+      "pivot": [700, 815],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "15-plant-shelf.webp",
+      "pivot": [968, 154],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "16-candle-glow.webp",
+      "pivot": [1122, 148],
+      "near": [1.0, 1.0]
+    },
+    {
+      "file": "17-candle-flame.webp",
+      "pivot": [1122, 164],
+      "near": [1.0, 1.0]
+    }
+  ],
+  "sunlight": "sunlight.webp"
+}
