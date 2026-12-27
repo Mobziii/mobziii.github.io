@@ -258,6 +258,7 @@ export const CONTENT = {
     text: 'For photo shoots, design work or just to say hello.',
     email: 'shbzmobi@gmail.com',
     instagram: 'https://www.instagram.com/_mobziii_/',
+    linkedin: 'https://www.linkedin.com/in/mobina-shahbazi/',
   },
 
   works: [

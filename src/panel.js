@@ -52,6 +52,7 @@ function contactPage({ contact }) {
       { className: 'links' },
       el('li', {}, el('a', { href: 'mailto:' + contact.email, textContent: contact.email })),
       el('li', {}, external('Instagram @' + instagram, contact.instagram)),
+      el('li', {}, external('LinkedIn', contact.linkedin)),
     ),
   ];
 }
