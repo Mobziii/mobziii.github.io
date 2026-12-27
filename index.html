@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mobzi | Mobina Shahbazi, photographer and graphic designer</title>
-<meta name="description" content="The portfolio of Mobina Shahbazi (Mobzi): advertising photography, branding, illustration, architecture and landscape.">
+<meta name="description" content="Portfolio of Mobina Shahbazi (مبینا شهبازی), known as Mobzi: advertising photography, branding, illustration, architecture and landscape.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mobzi | Mobina Shahbazi, photographer and graphic designer">
 <meta property="og:description" content="Step into the studio: advertising photography, branding, illustration and a sleeping cat.">
@@ -18,6 +18,52 @@
 <meta name="theme-color" content="#f6eedf">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mobziii.github.io/#mobina",
+      "name": "Mobina Shahbazi",
+      "alternateName": [
+        "Mobzi",
+        "مبینا شهبازی"
+      ],
+      "jobTitle": "Photographer and graphic designer",
+      "url": "https://mobziii.github.io/",
+      "image": "https://mobziii.github.io/work/mobina-camera.jpg",
+      "email": "mailto:shbzmobi@gmail.com",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Semnan University"
+      },
+      "knowsAbout": [
+        "Photography",
+        "Advertising photography",
+        "Graphic design",
+        "Brand identity",
+        "Illustration"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/_mobziii_/",
+        "https://www.linkedin.com/in/mobina-shahbazi/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mobziii.github.io/#website",
+      "url": "https://mobziii.github.io/",
+      "name": "Mobzi",
+      "alternateName": "Mobina Shahbazi",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://mobziii.github.io/#mobina"
+      }
+    }
+  ]
+}
+</script>
 <script src="src/boot.js"></script>
 </head>
 <body>
@@ -30,9 +76,9 @@
       <button id="work" type="button" aria-expanded="false" aria-controls="works">Work</button>
       <ul id="works" hidden></ul>
     </div>
-    <a href="#about">About me</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
+    <a href="about.html" data-key="about">About me</a>
+    <a href="#cv" data-key="cv">CV</a>
+    <a href="#contact" data-key="contact">Contact</a>
   </nav>
 </header>
 <main id="scroller">
@@ -54,7 +100,7 @@
   <button type="button" class="shut">Close</button>
 </dialog>
 <p id="status" role="status">Opening the studio…</p>
-<noscript><p class="note">This page needs JavaScript to draw the studio.</p></noscript>
+<noscript><p class="note">This page needs JavaScript to draw the studio. <a href="about.html">Read about Mobina and see her projects.</a></p></noscript>
 <script type="module" src="src/main.js"></script>
 </body>
 </html>

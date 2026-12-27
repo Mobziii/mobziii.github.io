@@ -69,7 +69,8 @@ for (const s of txt.works
   .map(w => byKey(w.id))
   .filter(Boolean)) {
   const a = document.createElement('a');
-  a.href = '#' + s.key;
+  a.href = s.work.page;
+  a.dataset.key = s.key;
   a.textContent = s.title;
   const li = document.createElement('li');
   li.append(a);
@@ -87,7 +88,11 @@ const menu = on => {
 workBtn.onclick = () => works(workList.hidden);
 menuBtn.onclick = () => menu(menuBtn.getAttribute('aria-expanded') !== 'true');
 nav.addEventListener('click', ev => {
-  if (ev.target.closest('a')) menu(false);
+  const a = ev.target.closest('a');
+  if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+  ev.preventDefault();
+  menu(false);
+  location.hash = a.dataset.key;
 });
 document.addEventListener('pointerdown', ev => {
   if (!header.contains(ev.target)) menu(false);
@@ -303,7 +308,7 @@ async function sync() {
   document.title = on ? `${open.title} | ${txt.name}` : `${txt.name} | ${txt.fullName}, ${txt.role.toLowerCase()}`;
   nav
     .querySelectorAll('a')
-    .forEach(a => (a.hash === '#' + on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+    .forEach(a => (a.dataset.key === on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   firstLoad = false;
   busy = false;
 }

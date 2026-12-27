@@ -262,7 +262,7 @@ export const CONTENT = {
 
   works: [
     {
-      id: 'vermeer',
+      id: 'vermeer', page: 'projects/after-vermeer.html',
       place: 'frame-low',
       kind: 'photos',
       title: 'After Vermeer',
@@ -275,7 +275,7 @@ export const CONTENT = {
       ],
     },
     {
-      id: 'advertising',
+      id: 'advertising', page: 'projects/advertising-photography.html',
       place: 'frame-big',
       kind: 'photos',
       title: 'Advertising photography',
@@ -286,7 +286,7 @@ export const CONTENT = {
       sheet: 'work/thesis-thumbs.jpg',
     },
     {
-      id: 'five',
+      id: 'five', page: 'projects/five.html',
       place: 'frame-right',
       kind: 'project',
       title: 'FIVE',
@@ -301,7 +301,7 @@ export const CONTENT = {
       ],
     },
     {
-      id: 'wear',
+      id: 'wear', page: 'projects/wear.html',
       place: 'frame-left',
       kind: 'project',
       title: 'WeAr',
@@ -312,7 +312,7 @@ export const CONTENT = {
       sheet: 'work/wear-thumbs.jpg',
     },
     {
-      id: 'vayu',
+      id: 'vayu', page: 'projects/vayu.html',
       place: 'paper-top',
       kind: 'project',
       title: 'Vayu, goddess of the wind',
@@ -322,7 +322,7 @@ export const CONTENT = {
       sheet: 'work/vayu-thumbs.jpg',
     },
     {
-      id: 'photography',
+      id: 'photography', page: 'projects/photography.html',
       place: 'strip',
       kind: 'photos',
       title: 'Photography',
@@ -338,7 +338,7 @@ export const CONTENT = {
       ],
     },
     {
-      id: 'soul',
+      id: 'soul', page: 'projects/soul.html',
       place: 'paper-low',
       kind: 'project',
       title: 'Soul',
@@ -347,7 +347,7 @@ export const CONTENT = {
       sheet: 'work/soul-thumbs.jpg',
     },
     {
-      id: 'pinito',
+      id: 'pinito', page: 'projects/pinito.html',
       place: 'paper-window',
       kind: 'project',
       title: 'Pinito',
@@ -357,7 +357,7 @@ export const CONTENT = {
       sheet: 'work/pinito-thumbs.jpg',
     },
     {
-      id: 'illustration',
+      id: 'illustration', page: 'projects/illustration.html',
       place: 'paper-left',
       kind: 'project',
       title: 'Illustration and type',
@@ -368,7 +368,7 @@ export const CONTENT = {
       sheet: 'work/illustration-thumbs.jpg',
     },
     {
-      id: 'certificates',
+      id: 'certificates', page: 'projects/certificates.html',
       place: 'print-small',
       kind: 'project',
       title: 'Certificates',
@@ -378,7 +378,7 @@ export const CONTENT = {
       sheet: 'work/certificates-thumbs.jpg',
     },
     {
-      id: 'baking',
+      id: 'baking', page: 'projects/baking.html',
       place: 'cake',
       kind: 'project',
       menu: false,

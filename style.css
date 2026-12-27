@@ -838,3 +838,7 @@ body:not(.phone):not(.flat) #panel.about {
 .open .outline {
   visibility: hidden;
 }
+
+.note a {
+  pointer-events: auto;
+}
